@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savings Goal Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --goal: 2000000;
+    --achieved: 173793;
+    --bg: #0a0e1a;
+    --card: #111827;
+    --border: #1f2d45;
+    --accent: #00e5a0;
+    --accent2: #0ea5e9;
+    --text: #e8f0fe;
+    --muted: #6b7fa3;
+    --danger: #f87171;
+  }
+
+  body {
+    font-family: 'Sora', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: -40%;
+    left: -20%;
+    width: 80%;
+    height: 80%;
+    background: radial-gradient(ellipse, rgba(0,229,160,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  body::after {
+    content: '';
+    position: fixed;
+    bottom: -30%;
+    right: -10%;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(ellipse, rgba(14,165,233,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 36px 40px;
+    width: 100%;
+    max-width: 480px;
+    position: relative;
+    overflow: hidden;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    opacity: 0.6;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+  }
+
+  .title-group {}
+
+  .label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+
+  .title {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.2;
+  }
+
+  .year-badge {
+    background: rgba(0,229,160,0.1);
+    border: 1px solid rgba(0,229,160,0.25);
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 100px;
+  }
+
+  /* Big percent display */
+  .percent-display {
+    text-align: center;
+    margin: 8px 0 24px;
+    position: relative;
+  }
+
+  .percent-num {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-family: 'JetBrains Mono', monospace;
+    display: inline-block;
+    animation: countUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) both 0.3s;
+  }
+
+  @keyframes countUp {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .percent-label {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+    letter-spacing: 0.05em;
+  }
+
+  /* Progress bar */
+  .bar-wrap {
+    margin-bottom: 28px;
+  }
+
+  .bar-track {
+    background: rgba(255,255,255,0.06);
+    border-radius: 100px;
+    height: 14px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 100px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    width: 0%;
+    transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+    position: relative;
+    box-shadow: 0 0 16px rgba(0,229,160,0.4);
+  }
+
+  .bar-fill::after {
+    content: '';
+    position: absolute;
+    right: 0; top: 0; bottom: 0;
+    width: 4px;
+    background: white;
+    border-radius: 100px;
+    opacity: 0.8;
+  }
+
+  .bar-milestones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    padding: 0 2px;
+  }
+
+  .milestone {
+    font-size: 9px;
+    color: var(--muted);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Stats grid */
+  .stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .stat {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+
+  .stat-value {
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text);
+  }
+
+  .stat-value.green { color: var(--accent); }
+  .stat-value.blue { color: var(--accent2); }
+  .stat-value.red { color: var(--danger); }
+
+  /* Edit section */
+  .edit-section {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+  }
+
+  .edit-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  .edit-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .edit-input {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .edit-input:focus {
+    border-color: var(--accent);
+    background: rgba(0,229,160,0.04);
+  }
+
+  .edit-input::placeholder { color: var(--muted); }
+
+  .update-btn {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    color: #000;
+    font-family: 'Sora', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+    white-space: nowrap;
+  }
+
+  .update-btn:hover { opacity: 0.9; transform: scale(1.02); }
+  .update-btn:active { transform: scale(0.98); }
+
+  .updated-msg {
+    font-size: 11px;
+    color: var(--accent);
+    margin-top: 8px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .updated-msg.show { opacity: 1; }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <div class="title-group">
+      <div class="label">💰 Savings Goal</div>
+      <div class="title">Financial Year<br>2026 – 27</div>
+    </div>
+    <div class="year-badge">FY 26–27</div>
+  </div>
+
+  <div class="percent-display">
+    <div class="percent-num" id="percentNum">0%</div>
+    <div class="percent-label">of ₹20,00,000 goal achieved</div>
+  </div>
+
+  <div class="bar-wrap">
+    <div class="bar-track">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+    <div class="bar-milestones">
+      <span class="milestone">0</span>
+      <span class="milestone">25%</span>
+      <span class="milestone">50%</span>
+      <span class="milestone">75%</span>
+      <span class="milestone">100%</span>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-label">✅ Achieved</div>
+      <div class="stat-value green" id="achievedVal">₹1,73,793</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">🎯 Goal</div>
+      <div class="stat-value blue">₹20,00,000</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">🔲 Remaining</div>
+      <div class="stat-value red" id="remainingVal">₹18,26,207</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">📅 Months Left</div>
+      <div class="stat-value" id="monthsLeft">11</div>
+    </div>
+  </div>
+
+  <div class="edit-section">
+    <div class="edit-label">✏️ Update Achieved Amount</div>
+    <div class="edit-row">
+      <input class="edit-input" type="number" id="inputAmount" placeholder="e.g. 250000" />
+      <button class="update-btn" onclick="updateProgress()">Update</button>
+    </div>
+    <div class="updated-msg" id="updatedMsg">✓ Progress updated!</div>
+  </div>
+</div>
+
+<script>
+  const GOAL = 2000000;
+  let achieved = parseInt(localStorage.getItem('savings_achieved') || '173793');
+
+  function fmt(n) {
+    return '₹' + n.toLocaleString('en-IN');
+  }
+
+  function updateUI(value, animate) {
+    const pct = Math.min((value / GOAL) * 100, 100);
+
+    document.getElementById('achievedVal').textContent = fmt(value);
+    document.getElementById('remainingVal').textContent = fmt(Math.max(GOAL - value, 0));
+
+    // Animate percent counter
+    if (animate) {
+      let start = 0;
+      const end = pct;
+      const dur = 1500;
+      const startTime = performance.now();
+      function step(now) {
+        const p = Math.min((now - startTime) / dur, 1);
+        const ease = 1 - Math.pow(1 - p, 4);
+        const cur = start + (end - start) * ease;
+        document.getElementById('percentNum').textContent = cur.toFixed(1) + '%';
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    } else {
+      document.getElementById('percentNum').textContent = pct.toFixed(1) + '%';
+    }
+
+    setTimeout(() => {
+      document.getElementById('barFill').style.width = pct + '%';
+    }, 100);
+
+    // Months left (April 2026 = month 1, March 2027 = month 12)
+    const now = new Date();
+    const fyEnd = new Date(2027, 2, 31);
+    const diffMs = fyEnd - now;
+    const months = Math.max(Math.ceil(diffMs / (1000 * 60 * 60 * 24 * 30)), 0);
+    document.getElementById('monthsLeft').textContent = months;
+  }
+
+  function updateProgress() {
+    const val = parseInt(document.getElementById('inputAmount').value);
+    if (!val || val < 0) return;
+    achieved = val;
+    localStorage.setItem('savings_achieved', val);
+    updateUI(achieved, true);
+    document.getElementById('inputAmount').value = '';
+    const msg = document.getElementById('updatedMsg');
+    msg.classList.add('show');
+    setTimeout(() => msg.classList.remove('show'), 2500);
+  }
+
+  // Init
+  window.addEventListener('load', () => {
+    setTimeout(() => updateUI(achieved, true), 300);
+  });
+</script>
+
+</body>
+</html>
