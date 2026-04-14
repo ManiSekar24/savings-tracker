@@ -1,0 +1,394 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/Mani/Downloads/savings-tracker.html
+Subject: Savings Goal Tracker
+Date: Tue, 14 Apr 2026 16:44:06 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--g4PYRLHjtrgZg3ci3NE91lpquLvcpaxi4ZZ4zl2PCh----"
+
+
+------MultipartBoundary--g4PYRLHjtrgZg3ci3NE91lpquLvcpaxi4ZZ4zl2PCh----
+Content-Type: text/html
+Content-ID: <frame-1641B29924355BF61C5B2A1A4E8E4F5A@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/Mani/Downloads/savings-tracker.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-dffcf530-4275-4feb-a67b-ad108530401a@mhtml.blink" />
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<title>Savings Goal Tracker</title>
+<link href=3D"https://fonts.googleapis.com/css2?family=3DSora:wght@300;400;=
+600;700;800&amp;family=3DJetBrains+Mono:wght@400;600&amp;display=3Dswap" re=
+l=3D"stylesheet">
+
+</head>
+<body>
+
+<div class=3D"card">
+  <div class=3D"header">
+    <div class=3D"title-group">
+      <div class=3D"label">=F0=9F=92=B0 Savings Goal</div>
+      <div class=3D"title">Financial Year<br>2026 =E2=80=93 27</div>
+    </div>
+    <div class=3D"year-badge">FY 26=E2=80=9327</div>
+  </div>
+
+  <div class=3D"percent-display">
+    <div class=3D"percent-num" id=3D"percentNum">8.7%</div>
+    <div class=3D"percent-label">of =E2=82=B920,00,000 goal achieved</div>
+  </div>
+
+  <div class=3D"bar-wrap">
+    <div class=3D"bar-track">
+      <div class=3D"bar-fill" id=3D"barFill" style=3D"width: 8.68965%;"></d=
+iv>
+    </div>
+    <div class=3D"bar-milestones">
+      <span class=3D"milestone">0</span>
+      <span class=3D"milestone">25%</span>
+      <span class=3D"milestone">50%</span>
+      <span class=3D"milestone">75%</span>
+      <span class=3D"milestone">100%</span>
+    </div>
+  </div>
+
+  <div class=3D"stats">
+    <div class=3D"stat">
+      <div class=3D"stat-label">=E2=9C=85 Achieved</div>
+      <div class=3D"stat-value green" id=3D"achievedVal">=E2=82=B91,73,793<=
+/div>
+    </div>
+    <div class=3D"stat">
+      <div class=3D"stat-label">=F0=9F=8E=AF Goal</div>
+      <div class=3D"stat-value blue">=E2=82=B920,00,000</div>
+    </div>
+    <div class=3D"stat">
+      <div class=3D"stat-label">=F0=9F=94=B2 Remaining</div>
+      <div class=3D"stat-value red" id=3D"remainingVal">=E2=82=B918,26,207<=
+/div>
+    </div>
+    <div class=3D"stat">
+      <div class=3D"stat-label">=F0=9F=93=85 Months Left</div>
+      <div class=3D"stat-value" id=3D"monthsLeft">12</div>
+    </div>
+  </div>
+
+  <div class=3D"edit-section">
+    <div class=3D"edit-label">=E2=9C=8F=EF=B8=8F Update Achieved Amount</di=
+v>
+    <div class=3D"edit-row">
+      <input class=3D"edit-input" type=3D"number" id=3D"inputAmount" placeh=
+older=3D"e.g. 250000">
+      <button class=3D"update-btn">Update</button>
+    </div>
+    <div class=3D"updated-msg" id=3D"updatedMsg">=E2=9C=93 Progress updated=
+!</div>
+  </div>
+</div>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--g4PYRLHjtrgZg3ci3NE91lpquLvcpaxi4ZZ4zl2PCh----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhs=
+k.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U=
++2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhs=
+k.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B=
+0-4B1, U+2116; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhs=
+k.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, =
+U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhs=
+k.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, =
+U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+=
+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhs=
+k.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, =
+U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2=
+-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; =
+}
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.=
+woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC=
+, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+=
+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhs=
+k.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U=
++2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhs=
+k.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B=
+0-4B1, U+2116; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhs=
+k.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, =
+U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhs=
+k.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, =
+U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+=
+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhs=
+k.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, =
+U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2=
+-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; =
+}
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsm=
+ono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.=
+woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC=
+, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+=
+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 300; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QspDre2.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 300; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QUpDg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 400; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QspDre2.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 400; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QUpDg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 600; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QspDre2.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 600; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QUpDg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 700; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QspDre2.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 700; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QUpDg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 800; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QspDre2.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Sora; font-style: normal; font-weight: 800; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72Xz=
+QUpDg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--g4PYRLHjtrgZg3ci3NE91lpquLvcpaxi4ZZ4zl2PCh----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-dffcf530-4275-4feb-a67b-ad108530401a@mhtml.blink
+
+@charset "utf-8";
+
+*, ::before, ::after { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+:root { --goal: 2000000; --achieved: 173793; --bg: #0a0e1a; --card: #111827=
+; --border: #1f2d45; --accent: #00e5a0; --accent2: #0ea5e9; --text: #e8f0fe=
+; --muted: #6b7fa3; --danger: #f87171; }
+
+body { font-family: Sora, sans-serif; background: var(--bg); color: var(--t=
+ext); min-height: 100vh; display: flex; align-items: center; justify-conten=
+t: center; padding: 20px; overflow: hidden; }
+
+body::before { content: ""; position: fixed; top: -40%; left: -20%; width: =
+80%; height: 80%; background: radial-gradient(rgba(0, 229, 160, 0.06) 0%, t=
+ransparent 70%); pointer-events: none; }
+
+body::after { content: ""; position: fixed; bottom: -30%; right: -10%; widt=
+h: 60%; height: 60%; background: radial-gradient(rgba(14, 165, 233, 0.06) 0=
+%, transparent 70%); pointer-events: none; }
+
+.card { background: var(--card); border: 1px solid var(--border); border-ra=
+dius: 24px; padding: 36px 40px; width: 100%; max-width: 480px; position: re=
+lative; overflow: hidden; animation: 0.6s ease 0s 1 normal both running fad=
+eUp; }
+
+.card::before { content: ""; position: absolute; top: 0px; left: 0px; right=
+: 0px; height: 1px; background: linear-gradient(90deg, transparent, var(--a=
+ccent), transparent); opacity: 0.6; }
+
+@keyframes fadeUp {=20
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.header { display: flex; align-items: center; justify-content: space-betwee=
+n; margin-bottom: 28px; }
+
+.title-group { }
+
+.label { font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-tra=
+nsform: uppercase; color: var(--accent); margin-bottom: 4px; }
+
+.title { font-size: 20px; font-weight: 800; color: var(--text); line-height=
+: 1.2; }
+
+.year-badge { background: rgba(0, 229, 160, 0.1); border: 1px solid rgba(0,=
+ 229, 160, 0.25); color: var(--accent); font-family: "JetBrains Mono", mono=
+space; font-size: 11px; font-weight: 600; padding: 6px 12px; border-radius:=
+ 100px; }
+
+.percent-display { text-align: center; margin: 8px 0px 24px; position: rela=
+tive; }
+
+.percent-num { font-size: 72px; font-weight: 800; line-height: 1; backgroun=
+d-image: ; background-position-x: ; background-position-y: ; background-siz=
+e: ; background-repeat: ; background-attachment: ; background-origin: ; bac=
+kground-color: ; -webkit-text-fill-color: transparent; background-clip: tex=
+t; font-family: "JetBrains Mono", monospace; display: inline-block; animati=
+on: 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.3s 1 normal both running countUp;=
+ }
+
+@keyframes countUp {=20
+  0% { opacity: 0; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.percent-label { font-size: 13px; color: var(--muted); margin-top: 4px; let=
+ter-spacing: 0.05em; }
+
+.bar-wrap { margin-bottom: 28px; }
+
+.bar-track { background: rgba(255, 255, 255, 0.06); border-radius: 100px; h=
+eight: 14px; overflow: hidden; position: relative; }
+
+.bar-fill { height: 100%; border-radius: 100px; background: linear-gradient=
+(90deg, var(--accent), var(--accent2)); width: 0%; transition: width 1.5s c=
+ubic-bezier(0.22, 1, 0.36, 1); position: relative; box-shadow: rgba(0, 229,=
+ 160, 0.4) 0px 0px 16px; }
+
+.bar-fill::after { content: ""; position: absolute; right: 0px; top: 0px; b=
+ottom: 0px; width: 4px; background: white; border-radius: 100px; opacity: 0=
+.8; }
+
+.bar-milestones { display: flex; justify-content: space-between; margin-top=
+: 8px; padding: 0px 2px; }
+
+.milestone { font-size: 9px; color: var(--muted); font-family: "JetBrains M=
+ono", monospace; }
+
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-b=
+ottom: 24px; }
+
+.stat { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--bord=
+er); border-radius: 14px; padding: 16px; }
+
+.stat-label { font-size: 10px; font-weight: 600; letter-spacing: 0.15em; te=
+xt-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+
+.stat-value { font-size: 18px; font-weight: 700; font-family: "JetBrains Mo=
+no", monospace; color: var(--text); }
+
+.stat-value.green { color: var(--accent); }
+
+.stat-value.blue { color: var(--accent2); }
+
+.stat-value.red { color: var(--danger); }
+
+.edit-section { border-top: 1px solid var(--border); padding-top: 20px; }
+
+.edit-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; tex=
+t-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+
+.edit-row { display: flex; gap: 8px; align-items: center; }
+
+.edit-input { flex: 1 1 0%; background: rgba(255, 255, 255, 0.05); border: =
+1px solid var(--border); border-radius: 10px; padding: 10px 14px; color: va=
+r(--text); font-family: "JetBrains Mono", monospace; font-size: 14px; outli=
+ne: none; transition: border-color 0.2s; }
+
+.edit-input:focus { border-color: var(--accent); background: rgba(0, 229, 1=
+60, 0.04); }
+
+.edit-input::placeholder { color: var(--muted); }
+
+.update-btn { background: linear-gradient(135deg, var(--accent), var(--acce=
+nt2)); border-width: medium; border-style: none; border-color: currentcolor=
+; border-image: initial; border-radius: 10px; padding: 10px 18px; color: rg=
+b(0, 0, 0); font-family: Sora, sans-serif; font-size: 13px; font-weight: 70=
+0; cursor: pointer; transition: opacity 0.2s, transform 0.1s; white-space: =
+nowrap; }
+
+.update-btn:hover { opacity: 0.9; transform: scale(1.02); }
+
+.update-btn:active { transform: scale(0.98); }
+
+.updated-msg { font-size: 11px; color: var(--accent); margin-top: 8px; text=
+-align: center; opacity: 0; transition: opacity 0.3s; font-family: "JetBrai=
+ns Mono", monospace; }
+
+.updated-msg.show { opacity: 1; }
+------MultipartBoundary--g4PYRLHjtrgZg3ci3NE91lpquLvcpaxi4ZZ4zl2PCh------
